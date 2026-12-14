@@ -330,13 +330,13 @@
         .cm-zoom button { width:34px; height:34px; border-radius:50%; border:1px solid rgba(111,214,238,.28); background:rgba(2,6,23,.68); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); color:#E2E8F0; font-size:17px; font-weight:600; cursor:pointer; box-shadow:0 4px 16px rgba(0,0,0,.35); }
         .cm-zoom button:hover { border-color:rgba(111,214,238,.75); color:#FFFFFF; }
         /* Keep original zoom arrow; original GMM flashing click hand and rays for Layers. */
-        .cm-zoom::before, .cm-legend::before { content:""; position:absolute; width:56px; height:31px; top:50%; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 40'%3E%3Cpath d='M4 13H45V3L70 20 45 37V27H4Z' fill='%238deeff'/%3E%3C/svg%3E"); pointer-events:none; z-index:1; will-change:transform,opacity,filter; }
+        .cm-zoom::before, .cm-legend::before { content:""; position:absolute; width:50.4px; height:27.9px; top:50%; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 40'%3E%3Cpath d='M4 13H45V3L70 20 45 37V27H4Z' fill='%238deeff'/%3E%3C/svg%3E"); pointer-events:none; z-index:1; will-change:transform,opacity,filter; }
         .cm-zoom::before { right:calc(100% + 10px); transform:translate(-3px,-50%); animation:cmGoalForwardRight 1.35s ease-in-out infinite; }
-        .cm-legend::before { left:14px; right:auto; top:auto; bottom:calc(100% + 7px); width:20px; height:20px; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2032%2032%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cstyle%3E.gmm-hint-rays%7Banimation%3Arays%201.4s%20ease-in-out%20infinite%7D%40keyframes%20rays%7B0%25%2C100%25%7Bopacity%3A1%7D50%25%7Bopacity%3A.12%7D%7D%40media%28prefers-reduced-motion%3Areduce%29%7B.gmm-hint-rays%7Banimation%3Anone%7D%7D%3C%2Fstyle%3E%3Cg%20transform%3D%22rotate%28140%2016%2016%29%22%3E%3Cpath%20d%3D%22M13%2019V7.5a2.1%202.1%200%200%201%204.2%200v8.2l1.4-.8a2.1%202.1%200%200%201%203%201.6l1-.4a2.1%202.1%200%200%201%202.8%201.9v5.4c0%202.8-1.7%205-3.6%206H13L7%2022.5a2.1%202.1%200%200%201%203-2.9l3%202.6%22%20fill%3D%22%23effaff%22%20stroke%3D%22%23173d52%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20class%3D%22gmm-hint-rays%22%20d%3D%22M7.5%207%205%204.5M22.5%207%2025%204.5M15%202.5V0.8%22%20stroke%3D%22%2398ecff%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); transform:translateY(-1px); animation:cmLayerClickFlash 1.4s ease-in-out infinite; }
+        .cm-legend::before { left:14px; right:auto; top:auto; bottom:calc(100% + 7px); width:22px; height:22px; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2032%2032%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cstyle%3E.gmm-hint-rays%7Banimation%3Arays%201.4s%20ease-in-out%20infinite%7D%40keyframes%20rays%7B0%25%2C100%25%7Bopacity%3A1%7D50%25%7Bopacity%3A.12%7D%7D%40media%28prefers-reduced-motion%3Areduce%29%7B.gmm-hint-rays%7Banimation%3Anone%7D%7D%3C%2Fstyle%3E%3Cg%20transform%3D%22rotate%28140%2016%2016%29%22%3E%3Cpath%20d%3D%22M13%2019V7.5a2.1%202.1%200%200%201%204.2%200v8.2l1.4-.8a2.1%202.1%200%200%201%203%201.6l1-.4a2.1%202.1%200%200%201%202.8%201.9v5.4c0%202.8-1.7%205-3.6%206H13L7%2022.5a2.1%202.1%200%200%201%203-2.9l3%202.6%22%20fill%3D%22%23effaff%22%20stroke%3D%22%23173d52%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20class%3D%22gmm-hint-rays%22%20d%3D%22M7.5%207%205%204.5M22.5%207%2025%204.5M15%202.5V0.8%22%20stroke%3D%22%2398ecff%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); transform:translateY(-1px); animation:cmLayerClickFlash 1.4s ease-in-out infinite; }
         @keyframes cmGoalForwardRight { 0%,100% { transform:translate(-3px,-50%); opacity:.42; filter:drop-shadow(0 0 2px #47c7ee); } 48%,70% { transform:translate(3px,-50%); opacity:1; filter:drop-shadow(0 0 9px #7deaff) drop-shadow(0 0 3px #d2faff); } }
         @keyframes cmLayerClickFlash { 0%,100% { transform:translateY(-1px); opacity:1; filter:drop-shadow(0 1px 2px #000b) drop-shadow(0 0 3px #98ecff); } 50% { transform:translateY(1px); opacity:.70; filter:drop-shadow(0 1px 2px #000b); } }
         @media (prefers-reduced-motion:reduce) { .cm-zoom::before, .cm-legend::before { animation:none; opacity:1; filter:drop-shadow(0 0 5px #7deaff); } }
-        @media (max-width:760px) { .cm-zoom::before { width:36px; height:20px; right:calc(100% + 6px); } .cm-legend::before { width:16px; height:16px; left:14px; bottom:calc(100% + 6px); } }
+        @media (max-width:760px) { .cm-zoom::before { width:32.4px; height:18px; right:calc(100% + 6px); } .cm-legend::before { width:17.6px; height:17.6px; left:14px; bottom:calc(100% + 6px); } }
         @media print { .cm-zoom::before, .cm-legend::before { display:none!important; } }
         .cm-fallback[hidden] { display:none !important; }
         .cm-fallback { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#94A3B8; font-size:.9rem; padding:20px; text-align:center; }
@@ -744,7 +744,7 @@
     e.preventDefault(); applyCam(); req();
   });
 
-  /* render loop: runs while visible; slow idle orbit after 6 s without input */
+  /* render loop: immediate default orbit on load; resumes after 6 s without input */
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var pending = false, size = { w: 0, h: 0 }, lastT = 0, visible = false;
   function req() { if (!pending) { pending = true; requestAnimationFrame(frame); } }
@@ -784,7 +784,7 @@
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; if (visible) req(); }).observe(stage);
   else visible = true;
   window.addEventListener('resize', req);
-  setView('cbd', true); refreshText(); showInfo(null); req();
+  setView('cbd', true); lastInput = performance.now() - 6001; refreshText(); showInfo(null); req();
   window.CBDMAP_API = { setView: setView, select: function (id) { var b = byId[id]; if (b) select(b.mesh); } };
 })();
 </script>
