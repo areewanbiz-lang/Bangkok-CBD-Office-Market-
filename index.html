@@ -332,11 +332,11 @@
         /* Keep original zoom arrow; original GMM flashing click hand and rays for Layers. */
         .cm-zoom::before, .cm-legend::before { content:""; position:absolute; width:50.4px; height:27.9px; top:50%; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 40'%3E%3Cpath d='M4 13H45V3L70 20 45 37V27H4Z' fill='%238deeff'/%3E%3C/svg%3E"); pointer-events:none; z-index:1; will-change:transform,opacity,filter; }
         .cm-zoom::before { right:calc(100% + 10px); transform:translate(-3px,-50%); animation:cmGoalForwardRight 1.35s ease-in-out infinite; }
-        .cm-legend::before { left:14px; right:auto; top:auto; bottom:calc(100% + 7px); width:24.2px; height:24.2px; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2032%2032%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cstyle%3E.gmm-hint-rays%7Banimation%3Arays%201.4s%20ease-in-out%20infinite%7D%40keyframes%20rays%7B0%25%2C100%25%7Bopacity%3A1%7D50%25%7Bopacity%3A.12%7D%7D%40media%28prefers-reduced-motion%3Areduce%29%7B.gmm-hint-rays%7Banimation%3Anone%7D%7D%3C%2Fstyle%3E%3Cg%20transform%3D%22rotate%28140%2016%2016%29%22%3E%3Cpath%20d%3D%22M13%2019V7.5a2.1%202.1%200%200%201%204.2%200v8.2l1.4-.8a2.1%202.1%200%200%201%203%201.6l1-.4a2.1%202.1%200%200%201%202.8%201.9v5.4c0%202.8-1.7%205-3.6%206H13L7%2022.5a2.1%202.1%200%200%201%203-2.9l3%202.6%22%20fill%3D%22%23effaff%22%20stroke%3D%22%23173d52%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20class%3D%22gmm-hint-rays%22%20d%3D%22M7.5%207%205%204.5M22.5%207%2025%204.5M15%202.5V0.8%22%20stroke%3D%22%2398ecff%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); transform:translateY(-1px); animation:cmLayerClickFlash 1.4s ease-in-out infinite; }
+        .cm-legend::before { left:14px; right:auto; top:auto; bottom:calc(100% + 7px); width:48px; height:48px; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2032%2032%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cstyle%3E.gmm-hint-rays%7Banimation%3Arays%201.4s%20ease-in-out%20infinite%7D%40keyframes%20rays%7B0%25%2C100%25%7Bopacity%3A1%7D50%25%7Bopacity%3A.12%7D%7D%40media%28prefers-reduced-motion%3Areduce%29%7B.gmm-hint-rays%7Banimation%3Anone%7D%7D%3C%2Fstyle%3E%3Cg%20transform%3D%22rotate%28140%2016%2016%29%22%3E%3Cpath%20d%3D%22M13%2019V7.5a2.1%202.1%200%200%201%204.2%200v8.2l1.4-.8a2.1%202.1%200%200%201%203%201.6l1-.4a2.1%202.1%200%200%201%202.8%201.9v5.4c0%202.8-1.7%205-3.6%206H13L7%2022.5a2.1%202.1%200%200%201%203-2.9l3%202.6%22%20fill%3D%22%23effaff%22%20stroke%3D%22%23173d52%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20class%3D%22gmm-hint-rays%22%20d%3D%22M7.5%207%205%204.5M22.5%207%2025%204.5M15%202.5V0.8%22%20stroke%3D%22%2398ecff%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); transform:translateY(-1px); animation:cmLayerClickFlash 1.4s ease-in-out infinite; }
         @keyframes cmGoalForwardRight { 0%,100% { transform:translate(-3px,-50%); opacity:.42; filter:drop-shadow(0 0 2px #47c7ee); } 48%,70% { transform:translate(3px,-50%); opacity:1; filter:drop-shadow(0 0 9px #7deaff) drop-shadow(0 0 3px #d2faff); } }
         @keyframes cmLayerClickFlash { 0%,100% { transform:translateY(-1px); opacity:1; filter:drop-shadow(0 1px 2px #000b) drop-shadow(0 0 3px #98ecff); } 50% { transform:translateY(1px); opacity:.70; filter:drop-shadow(0 1px 2px #000b); } }
         @media (prefers-reduced-motion:reduce) { .cm-zoom::before, .cm-legend::before { animation:none; opacity:1; filter:drop-shadow(0 0 5px #7deaff); } }
-        @media (max-width:760px) { .cm-zoom::before { width:32.4px; height:18px; right:calc(100% + 6px); } .cm-legend::before { width:19.36px; height:19.36px; left:14px; bottom:calc(100% + 6px); } }
+        @media (max-width:760px) { .cm-zoom::before { width:32.4px; height:18px; right:calc(100% + 6px); } .cm-legend::before { width:38.4px; height:38.4px; left:14px; bottom:calc(100% + 6px); } }
         @media print { .cm-zoom::before, .cm-legend::before { display:none!important; } }
         .cm-fallback[hidden] { display:none !important; }
         .cm-fallback { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#94A3B8; font-size:.9rem; padding:20px; text-align:center; }
@@ -367,6 +367,18 @@
             h2, h3 { break-after:avoid; }
         }
     </style>
+<style id="cbd-v17-title-case">.cbd-heading-case,.cbd-heading-case *{text-transform:none!important}</style>
+<style id="cbd-v19-camera-hand-style">
+   .cm-pills .cm-pill[data-cm-view="cbd"]{position:relative;overflow:visible}
+   .cm-pills .cm-pill[data-cm-view="cbd"]::after{content:none!important;display:none!important}
+   .cm-pills .cm-pill .cbd-camera-hand{position:absolute;display:block;width:60px;height:60px;left:-60px;bottom:0px;pointer-events:none;overflow:visible;z-index:9;filter:drop-shadow(0 1px 2px #000b) drop-shadow(0 0 4px #98ecff);animation:cbdCameraTap 1.4s ease-in-out infinite;flex:none;}
+   .cbd-camera-click-rays{animation:cbdCameraRays 1.4s ease-in-out infinite;}
+   @keyframes cbdCameraTap{0%,100%{transform:translate(-1px,-2px)}45%,55%{transform:translate(1px,2px)}}
+   @keyframes cbdCameraRays{0%,100%{opacity:.18}38%,60%{opacity:1}80%{opacity:.25}}
+   @media(max-width:760px){.cm-pills .cm-pill .cbd-camera-hand{width:48px;height:48px;left:0;bottom:calc(100% + 3px)}}
+   @media(prefers-reduced-motion:reduce){.cbd-camera-hand,.cbd-camera-click-rays{animation:none!important;opacity:1}}
+   @media print{.cbd-camera-hand{display:none!important}}
+   </style>
 </head>
 
 <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-teal-500 selection:text-white">
@@ -420,7 +432,7 @@
         <section id="section-map">
 <div id="cbd-map-block" class="cm-wrap">
 <div class="cm-head"><div><div class="cm-kicker">Interactive CBD Map</div><h3 class="cm-title">Sub-Markets, Benchmark Towers &amp; Transit</h3><p class="cm-sub">Drag to rotate · scroll or pinch to zoom · click an area or building for its figures</p></div></div>
-<div class="cm-stage" id="cm-stage" tabindex="0" aria-label="3D map of the Bangkok CBD"><canvas id="cm-canvas"></canvas><div class="cm-labels" id="cm-labels" data-i18n-skip></div><div class="cm-info" id="cm-info" data-i18n-skip aria-live="polite"></div><div class="cm-legend" role="group" aria-label="Layers"><div class="cm-leg-h">Layers</div><button type="button" class="cm-leg" data-cm-layer="A" aria-pressed="true"><i style="--c:#6F93FF"></i><span>Grade A / A+</span></button><button type="button" class="cm-leg" data-cm-layer="B" aria-pressed="true"><i style="--c:#C4B5FD"></i><span>Grade B / B+</span></button><button type="button" class="cm-leg" data-cm-layer="C" aria-pressed="true"><i style="--c:#5EEAD4"></i><span>Value B / C+</span></button><button type="button" class="cm-leg" data-cm-layer="areas" aria-pressed="true"><i style="--c:#2DD4BF"></i><span>Sub-market areas</span></button><button type="button" class="cm-leg cm-leg-line" data-cm-layer="bts1" aria-pressed="true"><i style="--c:#76B729"></i><span>BTS Sukhumvit Line</span></button><button type="button" class="cm-leg cm-leg-line" data-cm-layer="bts2" aria-pressed="true"><i style="--c:#02817D"></i><span>BTS Silom Line</span></button><button type="button" class="cm-leg cm-leg-line" data-cm-layer="mrt" aria-pressed="true"><i style="--c:#1964B7"></i><span>MRT Blue Line</span></button><button type="button" class="cm-leg cm-leg-line" data-cm-layer="arl" aria-pressed="true"><i style="--c:#761F21"></i><span>Airport Rail Link</span></button><div class="cm-leg cm-leg-gmm"><i style="--c:#F6CF6A"></i>★ GMM Grammy Place</div></div><div class="cm-pills" role="group" aria-label="Camera views"><button type="button" class="cm-pill active" data-cm-view="cbd"><span>Whole CBD</span></button><button type="button" class="cm-pill" data-cm-view="asoke"><span>★ Asoke close-up</span></button><button type="button" class="cm-pill" data-cm-view="prime"><span>Ploenchit prime core</span></button><button type="button" class="cm-pill" data-cm-view="transit"><span>Stations around Asoke</span></button><button type="button" class="cm-pill" data-cm-view="silom"><span>Silom–Rama IV</span></button><button type="button" class="cm-pill" data-cm-view="top"><span>Top-down</span></button></div><div class="cm-zoom"><button type="button" data-cm-zoom="in" aria-label="Zoom in">+</button><button type="button" data-cm-zoom="out" aria-label="Zoom out">−</button></div><div class="cm-fallback" id="cm-fallback" hidden><span>The 3D map needs WebGL, which this browser has turned off.</span></div></div>
+<div class="cm-stage" id="cm-stage" tabindex="0" aria-label="3D map of the Bangkok CBD"><canvas id="cm-canvas"></canvas><div class="cm-labels" id="cm-labels" data-i18n-skip></div><div class="cm-info" id="cm-info" data-i18n-skip aria-live="polite"></div><div class="cm-legend" role="group" aria-label="Layers"><div class="cm-leg-h">Layers</div><button type="button" class="cm-leg" data-cm-layer="A" aria-pressed="true"><i style="--c:#6F93FF"></i><span>Grade A / A+</span></button><button type="button" class="cm-leg" data-cm-layer="B" aria-pressed="true"><i style="--c:#C4B5FD"></i><span>Grade B / B+</span></button><button type="button" class="cm-leg" data-cm-layer="C" aria-pressed="true"><i style="--c:#5EEAD4"></i><span>Value B / C+</span></button><button type="button" class="cm-leg" data-cm-layer="areas" aria-pressed="true"><i style="--c:#2DD4BF"></i><span>Sub-market areas</span></button><button type="button" class="cm-leg cm-leg-line" data-cm-layer="bts1" aria-pressed="true"><i style="--c:#76B729"></i><span>BTS Sukhumvit Line</span></button><button type="button" class="cm-leg cm-leg-line" data-cm-layer="bts2" aria-pressed="true"><i style="--c:#02817D"></i><span>BTS Silom Line</span></button><button type="button" class="cm-leg cm-leg-line" data-cm-layer="mrt" aria-pressed="true"><i style="--c:#1964B7"></i><span>MRT Blue Line</span></button><button type="button" class="cm-leg cm-leg-line" data-cm-layer="arl" aria-pressed="true"><i style="--c:#761F21"></i><span>Airport Rail Link</span></button><div class="cm-leg cm-leg-gmm"><i style="--c:#F6CF6A"></i>★ GMM Grammy Place</div></div><div class="cm-pills" role="group" aria-label="Camera views"><button type="button" class="cm-pill active" data-cm-view="cbd"><svg id="cbd-v19-camera-hand" class="cbd-camera-hand" viewBox="-5 -5 42 42" aria-hidden="true" focusable="false"><g transform="rotate(120 16 16)"><path class="cbd-camera-hand-palm" d="M13 19V7.5a2.1 2.1 0 0 1 4.2 0v8.2l1.4-.8a2.1 2.1 0 0 1 3 1.6l1-.4a2.1 2.1 0 0 1 2.8 1.9v5.4c0 2.8-1.7 5-3.6 6H13L7 22.5a2.1 2.1 0 0 1 3-2.9l3 2.6Z" fill="#effaff" stroke="#173d52" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path class="cbd-camera-click-rays" d="M7.5 7 5 4.5M22.5 7 25 4.5M15 2.5V0.8" fill="none" stroke="#98ecff" stroke-width="2.1" stroke-linecap="round"/></g></svg><span>Whole CBD</span></button><button type="button" class="cm-pill" data-cm-view="asoke"><span>★ Asoke close-up</span></button><button type="button" class="cm-pill" data-cm-view="prime"><span>Ploenchit prime core</span></button><button type="button" class="cm-pill" data-cm-view="transit"><span>Stations around Asoke</span></button><button type="button" class="cm-pill" data-cm-view="silom"><span>Silom–Rama IV</span></button><button type="button" class="cm-pill" data-cm-view="top"><span>Top-down</span></button></div><div class="cm-zoom"><button type="button" data-cm-zoom="in" aria-label="Zoom in">+</button><button type="button" data-cm-zoom="out" aria-label="Zoom out">−</button></div><div class="cm-fallback" id="cm-fallback" hidden><span>The 3D map needs WebGL, which this browser has turned off.</span></div></div>
 <div class="cm-lines"><span><b style="background:#76B729"></b><span>BTS Sukhumvit Line</span> <em><span>elevated · Nana ‹ Asok › Phrom Phong</span></em></span><span><b style="background:#02817D"></b><span>BTS Silom Line</span> <em><span>elevated · meets MRT at Sala Daeng / Si Lom</span></em></span><span><b class="dash" style="border-color:#1964B7"></b><span>MRT Blue Line (underground)</span> <em><span>underground · QSNCC ‹ Sukhumvit › Phetchaburi</span></em></span><span><b style="background:#761F21"></b><span>Airport Rail Link</span> <em><span>highest deck · Ratchaprarop ‹ Makkasan › Ramkhamhaeng</span></em></span></div>
 <p class="cm-note">Conceptual 3D visualisation – not to scale. Building positions and heights are indicative; figures are from this dashboard (Q2 2026).</p>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -2926,6 +2938,40 @@
                 c.update('none');
             });
         }
+/* CBD V17: heading capitalisation, preserving original translation keys. */
+        var cbdHeadingSelector = 'h1,h2,h3,h4,h5,h6,th,nav a,.ig-banner-k,.ig-banner-bar,.ig-h,.ig-sub-h,.ig-lbl,.ig-abs-name,.ig-row-h,.ig-chev-t,.ig-grade-n,.ig-row-n,.ig-asset-n,.cm-kicker,.cm-leg-h,.cm-leg,.cm-pill,section .uppercase,header .uppercase';
+        var cbdAcronyms = new Set('CBD GMM GMMTV CAPEX OPEX NOI NER ESG PESTEL SWOT KPI FDI GDP BOT KKP EV HVAC THB USD BTS MRT ARL QSNCC OCC APAC B2B MNC MNCs REIT REITs GFA NLA GLA NFA RCA CM RFP RFPs BKK R&D P&L AI IT ICT EEC SME SMEs CEO CFO VP UK US UAE ASEAN IV IX II III Q1 Q2 Q3 Q4 H1 H2 T3 T4 T5 A+ B+ C+'.split(' ').map(function(x){return x.toUpperCase();}));
+        var cbdLower = new Set('a an and as at by for in of on or to via vs with per from into over under'.split(' '));
+        var cbdSpellings = {'qoq':'QoQ','yoy':'YoY','mom':'MoM','emquartier':'EmQuartier','ecoplex':'Ecoplex','webgl':'WebGL','gmmgrammy':'GMM Grammy','mckinsey':'McKinsey','sqm':'sqm','sq':'sq','mo':'mo','ft':'ft'};
+        function cbdTitleCase(value) {
+            if (!/[A-Za-z]/.test(value) || /[\u0e00-\u0e7f]/.test(value)) return value;
+            var src=value, matches=Array.from(src.matchAll(/[A-Za-z][A-Za-z0-9]*(?:['’][A-Za-z]+)?/g));
+            var index=0;
+            return src.replace(/[A-Za-z][A-Za-z0-9]*(?:['’][A-Za-z]+)?/g,function(word,offset){
+                var low=word.toLowerCase(), upper=word.toUpperCase(), i=index++, before=src.slice(0,offset), after=src.slice(offset+word.length);
+                if (low==='the') return 'The';
+                if (low==='occ' && word!=='OCC') return 'Occ';
+                if (low==='a' && (/\bgrade\s*$/i.test(before)||/^\+/.test(after)||/\/\s*$/.test(before)&&/\bgrade\b/i.test(before))) return 'A';
+                if (low==='a'||low==='an'||low==='and') return low;
+                if (Object.prototype.hasOwnProperty.call(cbdSpellings,low)) return cbdSpellings[low];
+                if (cbdAcronyms.has(upper)) { return /^(mncs|reits|rfps|smes)$/i.test(word)?upper.slice(0,-1)+'s':upper; }
+                if (low==='m' && (/\bsq\s*$/i.test(before)||/\/\s*$/.test(before))) return 'm';
+                if (cbdLower.has(low) && i!==0 && i!==matches.length-1) return low;
+                if (/^[A-Z]$/.test(word)&&/\b(?:grade|tier|value)\b/i.test(before)) return word;
+                if (/[a-z][A-Z]/.test(word)) return word; // retain established mixed-case names
+                return low.charAt(0).toUpperCase()+low.slice(1);
+            });
+        }
+        function cbdApplyHeadingCase(lang) {
+            var visited=new Set();
+            document.querySelectorAll(cbdHeadingSelector).forEach(function(el){
+                el.classList.add('cbd-heading-case');
+                if(lang==='th') return;
+                var walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return n.parentElement&&n.parentElement.closest('script,style,svg,[data-i18n-skip]')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}}),n;
+                while((n=walker.nextNode())) { if(!visited.has(n)){visited.add(n);n.nodeValue=cbdTitleCase(n.nodeValue);} }
+            });
+            if(lang!=='th') document.title=cbdTitleCase(document.title);
+        }
         function setLang(lang) {
             if (lang !== 'th') lang = 'en';
             if (!nodes) collect();
@@ -2940,6 +2986,7 @@
             });
             if (typeof updateCalculator === 'function') updateCalculator();
             trChart(lang);
+            cbdApplyHeadingCase(lang);
             try { localStorage.setItem('cbdLang', lang); } catch (e) {}
         }
         window.setReportLang = setLang;
@@ -2952,7 +2999,7 @@
             if (q) start = q; else if (/^#?th$/i.test(location.hash)) start = 'th';
             else if (localStorage.getItem('cbdLang')) start = localStorage.getItem('cbdLang');
         } catch (e) {}
-        if (start === 'th') setLang('th');
+        if (start === 'th') setLang('th'); else { if (!nodes) collect(); cbdApplyHeadingCase('en'); }
     })();
     </script>
 </body>
